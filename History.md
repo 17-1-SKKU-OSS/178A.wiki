@@ -6,5 +6,7 @@ README.md
 * 5/19 Whitecloudy 초벌번역 완료
 * 5/20 nuxlear 초벌번역 완료
 * 5/24 Whitecloudy 1차 검수 완료
+* 5/25 nuxlear 추가 번역
+* 5/25 Whitecloudy 추가 번역부분 1차 검수 완료
 
 [Vundle]: https://github.com/VundleVim/Vundle.vim
